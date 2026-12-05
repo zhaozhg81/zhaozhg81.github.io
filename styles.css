@@ -350,3 +350,41 @@ body {
   }
 }
 
+/* ------------ Earlier highlights (collapsible) ------------ */
+
+.highlights-more {
+  margin-top: 0.25rem;
+}
+
+.highlights-more summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-weight: 600;
+  padding: 0.6rem 0;
+}
+
+.highlights-more summary:hover {
+  text-decoration: underline;
+}
+
+/* ------------ Mobile: compact header & photo ------------ */
+
+@media (max-width: 800px) {
+  .header-inner {
+    gap: 0.4rem;
+    padding: 0.6rem 1rem;
+  }
+
+  .site-nav {
+    gap: 0.2rem;
+    font-size: 0.85rem;
+  }
+
+  .site-nav a {
+    padding: 0.2rem 0.55rem;
+  }
+
+  .hero-photo img {
+    max-width: 130px;
+  }
+}
